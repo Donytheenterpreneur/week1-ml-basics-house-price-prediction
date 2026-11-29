@@ -1,4 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
-<title>Learning-rate comparison</title><rect width="100%" height="100%" fill="#ffffff"/>
-<text x="450" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#202124">Learning-rate comparison</text>
-<text x="270" y="115" text-anchor="middle" font-family="Arial" font-size="18">Learning rate 0.01</text><rect x="170" y="264.6" width="70" height="125.4" fill="#1769aa"/><text x="205" y="254.6" text-anchor="middle" font-family="Arial" font-size="12">0.00100</text><text x="205" y="415" text-anchor="middle" font-family="Arial" font-size="12">Validation MSE</text><rect x="295" y="176.0" width="70" height="214.0" fill="#e67e22"/><text x="330" y="166.0" text-anchor="middle" font-family="Arial" font-size="12">0.06849</text><text x="330" y="415" text-anchor="middle" font-family="Arial" font-size="12">Test MSE</text><text x="620" y="115" text-anchor="middle" font-family="Arial" font-size="18">Learning rate 0.001</text><rect x="520" y="336.8" width="70" height="53.2" fill="#1769aa"/><text x="555" y="326.8" text-anchor="middle" font-family="Arial" font-size="12">0.00043</text><text x="555" y="415" text-anchor="middle" font-family="Arial" font-size="12">Validation MSE</text><rect x="645" y="293.8" width="70" height="96.2" fill="#e67e22"/><text x="680" y="283.8" text-anchor="middle" font-family="Arial" font-size="12">0.03079</text><text x="680" y="415" text-anchor="middle" font-family="Arial" font-size="12">Test MSE</text><text x="450" y="470" text-anchor="middle" font-family="Arial" font-size="12" fill="#555">Panels use different target scales. Compare each metric within its own panel.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540">
+<title>Learning-rate comparison</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" fill="#202124">Learning-rate comparison</text>
+<text x="265" y="92" text-anchor="middle" font-family="Arial" font-size="17">Final validation loss</text>
+<text x="265" y="115" text-anchor="middle" font-family="Arial" font-size="12" fill="#555">Normalized-target MSE</text>
+<path d="M90 145 V420 H440" fill="none" stroke="#333"/>
+<path d="M570 145 V420 H920" fill="none" stroke="#333"/>
+<text x="745" y="92" text-anchor="middle" font-family="Arial" font-size="17">Held-out test error</text>
+<text x="745" y="115" text-anchor="middle" font-family="Arial" font-size="12" fill="#555">MSE in original target units</text>
+<rect x="145" y="170" width="85" height="250" fill="#1769aa"/><text x="187.5" y="155" text-anchor="middle" font-family="Arial" font-size="13">0.001003</text>
+<rect x="290" y="314" width="85" height="106" fill="#e67e22"/><text x="332.5" y="299" text-anchor="middle" font-family="Arial" font-size="13">0.000425</text>
+<text x="187.5" y="448" text-anchor="middle" font-family="Arial" font-size="14">lr = 0.01</text><text x="332.5" y="448" text-anchor="middle" font-family="Arial" font-size="14">lr = 0.001</text>
+<rect x="625" y="194" width="85" height="226" fill="#1769aa"/><text x="667.5" y="179" text-anchor="middle" font-family="Arial" font-size="13">0.068486</text>
+<rect x="770" y="318" width="85" height="102" fill="#e67e22"/><text x="812.5" y="303" text-anchor="middle" font-family="Arial" font-size="13">0.030786</text>
+<text x="667.5" y="448" text-anchor="middle" font-family="Arial" font-size="14">lr = 0.01</text><text x="812.5" y="448" text-anchor="middle" font-family="Arial" font-size="14">lr = 0.001</text>
+<text x="500" y="500" text-anchor="middle" font-family="Arial" font-size="13" fill="#555">Each panel has its own scale. Compare bar heights only within a panel.</text>
+</svg>
