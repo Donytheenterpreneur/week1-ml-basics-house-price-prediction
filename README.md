@@ -1,7 +1,7 @@
-# week1-ml-basics-house-price-prediction
+# Week 1 Machine Learning: House Price Prediction
 
-## Additional project
+This repository is reserved for the Week 1 Machine Learning assignment and mini project only.
 
-The repository also contains the Skill Nexis Week 1 Deep Learning assignment and mini project:
+- `week1-ml-basics.zip` contains the original Machine Learning Week 1 project archive.
 
-- [Deep Learning Week 1: Numerical Pattern Predictor](deep-learning-week-1/README.md)
+Deep Learning Week 1 is maintained separately and is not part of this repository.
