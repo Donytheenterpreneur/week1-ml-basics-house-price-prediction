@@ -1,0 +1,30 @@
+{
+  "problem": "y = 3x^2 + 2x + 5 + Gaussian noise",
+  "samples": 1200,
+  "split_sizes": {
+    "train": 840,
+    "validation": 180,
+    "test": 180
+  },
+  "results": [
+    {
+      "learning_rate": 0.01,
+      "test_mse": 0.06848616153001785,
+      "test_rmse": 0.2616986036300659,
+      "test_mae": 0.20709113776683807,
+      "test_r2": 0.9991527795791626,
+      "final_train_loss_normalized": 0.0009816340548072563,
+      "final_validation_loss_normalized": 0.0010030214907601476
+    },
+    {
+      "learning_rate": 0.001,
+      "test_mse": 0.03078647516667843,
+      "test_rmse": 0.17546075582504272,
+      "test_mae": 0.13721729815006256,
+      "test_r2": 0.9996191263198853,
+      "final_train_loss_normalized": 0.0003093331055155162,
+      "final_validation_loss_normalized": 0.00042534185922704637
+    }
+  ],
+  "best_learning_rate_by_test_r2": 0.001
+}
